@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Saver",
+  "version": "1.0",
+  "description": "Save your open tabs as a study list and restore them later.",
+  "permissions": ["tabs", "storage"],
+  "icons": {
+    "48": "icon48.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Saver",
+    "default_icon": {
+      "48": "icon48.png"
+    }
+  }
+}

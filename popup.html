@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Tab Saver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- From Uiverse.io by 0xnihilism - https://uiverse.io/0xnihilism/average-mole-62
+       MIT License, Copyright (c) 0xnihilism (0xNihilist ) -->
+  <div class="nb-card">
+    <div class="nb-banner">
+      <span class="nb-banner-text">STUDY</span>
+      <span class="nb-banner-text">FOCUS</span>
+    </div>
+    <span class="nb-title">Tab Saver</span>
+    <p class="nb-subtitle">Save your open tabs. Bring them back later.</p>
+
+    <!-- From Uiverse.io by Pradeepsaranbishnoi - https://uiverse.io/Pradeepsaranbishnoi/heavy-dragonfly-92
+         MIT License, Copyright (c) Pradeepsaranbishnoi (Pradeep Saran) -->
+    <div class="ts-container">
+      <div class="ts-tabs">
+        <input type="radio" id="ts-radio-1" name="ts-tabs" checked>
+        <label class="ts-tab" for="ts-radio-1">Lists<span class="ts-notification">0</span></label>
+        <input type="radio" id="ts-radio-2" name="ts-tabs">
+        <label class="ts-tab" for="ts-radio-2">Save</label>
+        <input type="radio" id="ts-radio-3" name="ts-tabs">
+        <label class="ts-tab" for="ts-radio-3">Help</label>
+        <span class="ts-glider"></span>
+      </div>
+    </div>
+
+    <section id="view-lists">
+      <span class="nb-h2">Saved lists</span>
+      <div id="list-box"></div>
+    </section>
+
+    <section id="view-save" hidden>
+      <input id="name" placeholder="Name this list">
+      <span class="nb-h2">Pick tabs</span>
+      <div id="tab-box"></div>
+      <button id="save" class="nb-btn">Save selected tabs</button>
+    </section>
+
+    <section id="view-help" hidden>
+      <p class="nb-help">Open the Save tab, tick the tabs you want, and name your list. Press Open in Lists to bring them back.</p>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
